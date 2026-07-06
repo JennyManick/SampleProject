@@ -7,5 +7,7 @@ public class SampleGit {
 	}
 
 	public void div() {}
+	public void sub() {}
+	public void multiply() {}
 	
 }
